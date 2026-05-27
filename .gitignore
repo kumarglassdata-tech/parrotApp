@@ -1,0 +1,20 @@
+
+# Gradle
+.gradle/
+build/
+
+# Local config
+local.properties
+
+# IDE
+.idea/
+
+# Mac / Windows
+.DS_Store
+Thumbs.db
+
+# Generated files
+app/build/
+
+# Kotlin/Java intermediates
+*.class
